@@ -44,6 +44,13 @@ const projects = [
     repo: "navchandar/persistent-containers",
   },
   {
+    title: "Smart Tab Renamer",
+    description:
+      "Browser extension to automatically rename browser tabs using custom rules with title enforcement",
+    link: "https://github.com/navchandar/smart-tab-renamer/",
+    repo: "navchandar/smart-tab-renamer",
+  },
+  {
     title: "Token Copier",
     description:
       "Browser extension to copy your application's bearer token to the clipboard and use it any API tool",
@@ -53,7 +60,7 @@ const projects = [
   {
     title: "Laboratory",
     description:
-      "Multiple creative experiments and interactive web apps for fun and learning",
+      "Multiple tools, creative experiments and interactive web apps and games for fun and learning",
     link: "https://github.com/navchandar/lab?tab=readme-ov-file#project-index:~:text=Project%20Index",
     repo: "navchandar/lab",
   },
