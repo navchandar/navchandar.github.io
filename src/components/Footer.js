@@ -234,7 +234,7 @@ const Footer = () => {
           </a>
 
           <a
-            href="https://www.credly.com/users/naveenchandar/badges/"
+            href="https://www.credly.com/users/naveenchandar/badges/credly/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Credly Badges"
