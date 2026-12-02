@@ -144,7 +144,7 @@ const workData = [
   {
     company: "Hitachi Digital Services",
     company_official_name:
-      "Hitachi Vantara Software Services India Private Limited",
+      "Hitachi Digital Services India Private Limited",
     start: "Feb 2023",
     end: "Present",
     title: "Sr QA Automation Engineer",
