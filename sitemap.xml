@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://navchandar.github.io/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
     <loc>https://navchandar.github.io/Python-Random-Name-Generator/</loc>
     <lastmod>2025-04-15</lastmod>
     <priority>0.8</priority>
@@ -11,18 +16,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://navchandar.github.io/look-like-scanned/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://navchandar.github.io/smart-tab-renamer/</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://navchandar.github.io/persistent-containers/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <loc>https://navchandar.github.io/look-like-scanned/</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -31,9 +31,9 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://navchandar.github.io/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>1.0</priority>
+    <loc>https://navchandar.github.io/persistent-containers/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://navchandar.github.io/lab/alphabet/</loc>
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://navchandar.github.io/lab/company/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.75</priority>
   </url>
   <url>
@@ -67,7 +67,7 @@
   </url>
   <url>
     <loc>https://navchandar.github.io/lab/hospitals/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.75</priority>
   </url>
   <url>
@@ -77,7 +77,7 @@
   </url>
   <url>
     <loc>https://navchandar.github.io/lab/jobs/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.75</priority>
   </url>
   <url>
@@ -107,12 +107,42 @@
   </url>
   <url>
     <loc>https://navchandar.github.io/lab/serviceability/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://navchandar.github.io/lab/shapes/</loc>
     <lastmod>2026-11-08</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://navchandar.github.io/lab/shark/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://navchandar.github.io/lab/simon-says/</loc>
+    <lastmod>2026-08-08</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://navchandar.github.io/lab/snacks/</loc>
+    <lastmod>2026-11-22</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://navchandar.github.io/lab/type/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://navchandar.github.io/lab/video-convertor/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://navchandar.github.io/lab/whistle-counter/</loc>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.75</priority>
   </url>
 </urlset>
